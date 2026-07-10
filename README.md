@@ -1,23 +1,22 @@
-# HOTEL-MANAGMEN# HOTEL MANAGEMENT SYSTEM - C++
 
-## DESCRIPTION:
-Ye ek simple Hotel Management System hai jo C++ aur OOP ka use karke banaya gaya hai. 
-Is system se hum hotel ke rooms, customers aur billing ko easily manage kar sakte hain.
+# HOTEL MANAGEMENT SYSTEM - C++
+
+A simple Hotel Management System developed in C++ using OOP concepts.
 
 ## FEATURES:
-- **Add New Room**: Naya room add karna
-- **Check-In Customer**: Customer ka room book karna
-- **Check-Out Customer**: Customer ka checkout aur bill
-- **View All Rooms**: Saare rooms ki list dekhna
-- **Search Room**: Room number se room search karna
-- **Available Rooms**: Khali rooms check karna
-- **Generate Bill**: Customer ka bill calculate karna
+- Add New Room
+- Check-In Customer
+- Check-Out Customer
+- View All Rooms
+- Search Room by Room No
+- Calculate Bill
+- Display Available Rooms
 
 ## TECHNOLOGIES USED:
-- C++ Programming
-- Object Oriented Programming - OOP
+- C++
 - File Handling
+- OOP - Object Oriented Programming
 
 ## HOW TO RUN:
-1. `HOTEL MANAGMENT PROJECT.cpp` file ko CodeBlocks ya DevC++ mein open karo
-2. Compile karo aur Run karoT-CPP
+1. Open `HOTEL MANAGMENT PROJECT.cpp` in CodeBlocks or DevC++
+2. Compile and Run the code
